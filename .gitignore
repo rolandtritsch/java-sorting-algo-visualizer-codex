@@ -1,0 +1,4 @@
+.devcontainer
+.m2/
+target/
+*.zip
